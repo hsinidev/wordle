@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+    <meta name="description" content="Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!"> 
+    <meta name="author" content="HSINI">
+    <meta name="theme-color" content="#6aaa64" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="img/logo_32x32.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/logo_32x32.png" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="img/logo_192x192.png" />
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="build/bundle.css" />
+    <!-- FB Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wordle+ - A word guessing game" />
+    <meta property="og:description" content="Guess the word in 6 tries. Play daily, hourly and infinite modes." />
+    <meta property="og:image" content="img/og_1200x630.png" />
+    <script>
+      // PWA Service worker
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("sw.js");
+      }
+    </script>
+    <script src="/js/main.js"></script>
+    <script defer src="build/bundle.js"></script>
+    <title>Wordle - Play Online for Free</title>
+  
+    <meta property="og:title" content="Wordle - Play Online for Free">
+    <meta property="og:description" content="Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/wordle/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Wordle",
+  "description": "Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!",
+  "url": "https://unlockedgames.io/wordle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Wordle - Play Online for Free">
+    <meta property="og:description" content="Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/wordle/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Wordle",
+  "description": "Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!",
+  "url": "https://unlockedgames.io/wordle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Wordle - Play Online for Free">
+    <meta property="og:description" content="Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/wordle/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Wordle",
+  "description": "Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!",
+  "url": "https://unlockedgames.io/wordle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Wordle - Play Online for Free">
+    <meta property="og:description" content="Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/wordle/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Wordle",
+  "description": "Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!",
+  "url": "https://unlockedgames.io/wordle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  }
+}</script>
+
+    <meta property="og:title" content="Wordle - Play Online for Free">
+    <meta property="og:description" content="Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/wordle/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Wordle",
+  "description": "Play Wordle online for free. Unblocked and available on all devices. Experience the best Wordle gameplay now!",
+  "url": "https://unlockedgames.io/wordle/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  }
+}</script>
+</head>
+
+  <body>
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+<h2>Wordle: A Comprehensive Guide to the Popular Browser Game</h2>
+
+<h3>Game Overview</h3>
+<p>The Wordle game, also known as 7 Little Words, is a daily word-guessing game that challenges players to find a five-letter word in six attempts or less. The game is played on a single webpage where players input their guesses, and the game provides feedback in the form of colored tiles indicating whether each letter is correct or not.</p>
+
+<h3>How to Play (Controls and Objective)</h3>
+<p>To play Wordle, follow these steps:</p>
+<ul>
+<li><p>Enter your first guess by typing a five-letter word in the input field at the top of the webpage.</p></li>
+<li><p>The game will display feedback in the form of colored tiles, with green indicating correct letters in their correct positions and yellow indicating correct letters but not in their correct positions. Red indicates incorrect letters.</p></li>
+<li><p>Continue guessing until you correctly guess the word or run out of attempts (six tries)</p></li>
+</ul>
+
+<p>The objective is to find a five-letter word within the given time frame, while also maximizing your chances of getting each letter correct. A good strategy involves starting with common letters and gradually narrowing down the possibilities.</p>
+
+<h3>Tips and Tricks for Success</h3>
+<p><h3>Strategies for Common Letters</h3>
+<ul>
+<li><p>Carefully consider the frequency of each letter in the English language, especially common letters like E, A, O, I, and T.</p></li>
+<li><p>Use the process of elimination to narrow down your options by excluding letters that are less likely to appear in a word.</p></li>
+</ul>
+
+<p><h3>Word Patterns and Word Lists</h3>
+<ul>
+<li><p>Keep an eye out for common word patterns, such as prefixes, suffixes, or word families (e.g., -ate or -an).</p></li>
+<li><p>Use online resources like Word lists or thesauruses to help you generate possible words.</p></li>
+</ul>
+
+<h3>Why You Should Play It</h3>
+<p><p>The most significant advantage of playing Wordle is its simplicity and accessibility. Anyone can play, regardless of language proficiency or prior experience with word games.</p>
+<p>Wordle's interactive nature makes it an excellent tool for cognitive development, particularly in areas like pattern recognition and vocabulary building.</p>
+<p>Additionally, the game provides a fun and engaging way to spend time, which can be especially beneficial for those looking to relax and unwind after a long day.</p>
+
+<h3>Get Wordle on Your Browser</h3>
+<p><p>Wordle is available as a daily feature on various browsers and devices. You can find it by searching for "Wordle" in your browser's address bar or by visiting the official website (<a href="https://wordle.game">https://wordle.game</a>). Simply type your guesses, and you'll be able to see the feedback in real-time.</p>
+</div>
+</body>
+</html>
